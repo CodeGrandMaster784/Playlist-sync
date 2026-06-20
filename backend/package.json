@@ -1,0 +1,21 @@
+{
+  "name": "playlist-sync-backend",
+  "version": "1.0.0",
+  "description": "Backend API for playlist synchronization accross music streaming platforms.",
+  "main": "src/app.js",
+  
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "test": "jest"
+  },
+
+  "keywords": ["playlist", "sync", "spotify", "youtube"],
+  "author": "Anesu Jeffrey Shumba",
+  "license": "MIT",
+
+  "devDependencies": {
+    "nodemon": "^3.0.1",
+    "jest": "^29.6.5"
+  }
+}
